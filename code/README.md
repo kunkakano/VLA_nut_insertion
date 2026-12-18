@@ -1,7 +1,6 @@
 # code/ — 代码地图
 
-> 运行编号（与 README 一致）：M0 = `il_baseline`，M1 = `il_retimed`，M2 = `il_v2`，
-> M3 = `il_v2_mixed`，M4 = `il_v2_mixed2`，M5 = `il_v2_priv`。
+> 运行编号（与 README 一致）：M0 = `il_v2`，M1 = `il_v2_mixed`，M2 = `il_v2_mixed2`，M3 = `il_v2_priv`。
 
 ## 本地（笔记本）— `code/*.py`
 | 文件 | 作用 |
