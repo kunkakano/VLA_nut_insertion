@@ -84,8 +84,11 @@ reproduction guide.*
 ![M3 success rollout](assets/media/rollout_m3_success.gif)
 
 > seed 0、trial 0；315 步 ≈ 31.5 s。GIF 为 2× 速度（158 帧）；左：`agentview`，右：`wrist`。
-> 完整速度 mp4：[`assets/media/rollout_m3_success.mp4`](assets/media/rollout_m3_success.mp4)。
 > 录制脚本：`code/cloud/record_rollout.py`（同一评测协议，逐帧存下成功 trial 的两路相机画面）；GIF 生成：`code/tools/make_gif.py`。
+
+**▶ 完整视频（mp4，原始速度 31.5 s）**：[`assets/media/rollout_m3_success.mp4`](assets/media/rollout_m3_success.mp4)
+
+<video src="assets/media/rollout_m3_success.mp4" controls width="448"></video>
 
 ---
 
@@ -145,8 +148,8 @@ flowchart LR
 
 ## 5. 从零复现
 
-> 本仓库**不含**模型权重与原始数据（体积原因）。基座模型与训练框架是公开的；
-> 本项目的 LoRA adapter / 数据集可按第 4 步从头生成；也可从本地备份恢复（见 `docs/08_本地部署与复现.md`）。
+> 本仓库**不含**模型权重与原始数据（体积原因）。基座模型 π0.5 与训练框架 FluxVLA 都是公开的，按 §5.2 从 HuggingFace 拉取即可（不随本仓库分发）；
+> 本项目的 LoRA adapter / 数据集可按 §5.4 从头生成。
 
 ### 5.1 环境
 ```bash
