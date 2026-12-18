@@ -79,6 +79,14 @@ reproduction guide.*
 | P2 2 cm | **6/50 = 12%** | `not_near_peg` 22、`never_lifted` 21、`at_peg_not_seated` 1 |
 | P3 3 cm | **2/50 = 4%** | `not_near_peg` 29、`never_lifted` 19 |
 
+**M3 成功 rollout（仿真）**
+
+![M3 success rollout](assets/media/rollout_m3_success.gif)
+
+> seed 0、trial 0；315 步 ≈ 31.5 s。GIF 为 2× 速度（158 帧）；左：`agentview`，右：`wrist`。
+> 完整速度 mp4：[`assets/media/rollout_m3_success.mp4`](assets/media/rollout_m3_success.mp4)。
+> 录制脚本：`code/cloud/record_rollout.py`（同一评测协议，逐帧存下成功 trial 的两路相机画面）；GIF 生成：`code/tools/make_gif.py`。
+
 ---
 
 ## 2. 项目做了什么（方法）
