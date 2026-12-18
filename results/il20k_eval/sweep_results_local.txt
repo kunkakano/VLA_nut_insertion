@@ -1,0 +1,28 @@
+step-002500_none.jsonl                 n= 10 success=  0 (  0.0%) avg_success_steps=0 episode_s=70
+   failures: never_lifted=10
+step-002500_shift-light.jsonl          n=  5 success=  0 (  0.0%) avg_success_steps=0 episode_s=70
+   failures: never_lifted=4, not_near_peg=1
+step-005000_none.jsonl                 n= 10 success=  0 (  0.0%) avg_success_steps=0 episode_s=70
+   failures: never_lifted=9, not_near_peg=1
+step-005000_shift-light.jsonl          n=  5 success=  0 (  0.0%) avg_success_steps=0 episode_s=70
+   failures: never_lifted=4, not_near_peg=1
+step-007500_none.jsonl                 n= 10 success=  0 (  0.0%) avg_success_steps=0 episode_s=70
+   failures: never_lifted=8, dropped_or_stuck_high=2
+step-007500_shift-light.jsonl          n=  5 success=  0 (  0.0%) avg_success_steps=0 episode_s=70
+   failures: never_lifted=4, dropped_or_stuck_high=1
+step-010000_none.jsonl                 n= 10 success=  0 (  0.0%) avg_success_steps=0 episode_s=70
+   failures: never_lifted=10
+step-010000_shift-light.jsonl          n=  5 success=  0 (  0.0%) avg_success_steps=0 episode_s=70
+   failures: never_lifted=5
+step-012500_none.jsonl                 n= 10 success=  0 (  0.0%) avg_success_steps=0 episode_s=70
+   failures: never_lifted=8, not_near_peg=1, near_peg_miss=1
+step-012500_shift-light.jsonl          n=  5 success=  0 (  0.0%) avg_success_steps=0 episode_s=70
+   failures: never_lifted=4, dropped_or_stuck_high=1
+step-015000_none.jsonl                 n= 10 success=  0 (  0.0%) avg_success_steps=0 episode_s=70
+   failures: never_lifted=9, dropped_or_stuck_high=1
+step-015000_shift-light.jsonl          n=  5 success=  0 (  0.0%) avg_success_steps=0 episode_s=70
+   failures: never_lifted=5
+step-017500_none.jsonl                 n= 10 success=  0 (  0.0%) avg_success_steps=0 episode_s=69
+   failures: never_lifted=10
+step-017500_shift-light.jsonl          n=  5 success=  0 (  0.0%) avg_success_steps=0 episode_s=70
+   failures: never_lifted=4, dropped_or_stuck_high=1

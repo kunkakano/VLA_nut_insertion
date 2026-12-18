@@ -1,0 +1,9 @@
+ 
+formal_none.jsonl                      n= 50 success= 20 ( 40.0%) avg_success_steps=373 episode_s=40
+   failures: never_lifted=24, success=20, not_near_peg=5, dropped_or_stuck_high=1
+formal_shift-light.jsonl               n= 50 success= 21 ( 42.0%) avg_success_steps=374 episode_s=40
+   failures: success=21, never_lifted=19, not_near_peg=6, dropped_or_stuck_high=4
+formal_shift-medium.jsonl              n= 50 success=  6 ( 12.0%) avg_success_steps=366 episode_s=50
+   failures: not_near_peg=22, never_lifted=21, success=6, at_peg_not_seated=1
+formal_shift-heavy.jsonl               n= 50 success=  2 (  4.0%) avg_success_steps=536 episode_s=52
+   failures: not_near_peg=29, never_lifted=19, success=2

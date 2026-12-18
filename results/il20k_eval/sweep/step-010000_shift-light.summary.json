@@ -1,0 +1,20 @@
+{
+ "mode": "eval_policy",
+ "host": "127.0.0.1",
+ "port": 9999,
+ "perturb": "shift-light",
+ "seed": 0,
+ "inject_trigger": "lifted",
+ "inject_step": 250,
+ "lift_z": 0.95,
+ "trials": [
+  0,
+  5
+ ],
+ "execute_horizon": 10,
+ "max_steps": 1500,
+ "success": 0,
+ "success_rate": 0.0,
+ "wall_seconds": 356.1,
+ "out": "/root/vla_eval/sweep/step-010000_shift-light.jsonl"
+}

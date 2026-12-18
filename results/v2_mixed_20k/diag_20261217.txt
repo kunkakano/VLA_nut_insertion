@@ -1,0 +1,12 @@
+Phase3 判别实验（2026-12-17，v2_mixed_20k vs v2_20k）
+1) canary-on-clean（v2 clean 帧 32 个 query，MAE first-10 actions, raw 动作空间）
+   v2_20k : mean 0.0094 median 0.0035 | early(<=60) 0.0111 | close(90-110) 0.0106 | late(>=150) 0.0049
+   mixed  : mean 0.0097 median 0.0032 | early(<=60) 0.0090 | close(90-110) 0.0143 | late(>=150) 0.0039
+2) eh=5 快评（mixed，10 trial，seed0 none）: 1/10（t06 537 步成功；never_lifted 8/10）
+   对照 eh=10 同 trials 0-9：1/10（t06 成功）
+3) trace（mixed，trials 1,2）: 全程不闭夹爪；|dq| 增长到 2.0-2.5 rad；漂移后动作幅值缩到 0.05-0.17
+   （v2_20k 的 trace 里 t=70-103 会闭夹爪、|dq|<=1.4）
+4) canary-on-recovery（recovery 帧 18 query，离流形状态）
+   v2_20k : mean 0.0409 median 0.0141 | takeover(off<=3) 0.0965 | early(<=30) 0.0580 | late(>=80) 0.0067
+   mixed  : mean 0.0194 median 0.0152 | takeover(off<=3) 0.0403 | early(<=30) 0.0277 | late(>=80) 0.0028
+   -> mixed 在离流形状态上的 teacher-forced 误差降了约一半，clean 帧不变（无遗忘）

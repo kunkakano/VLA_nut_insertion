@@ -1,0 +1,13 @@
+# 大文件 / 数据 / 权重（不入库，见 README）
+data/
+*.npz
+*.mp4
+*.pt
+*.safetensors
+*.tar.gz
+backup_cloud_*/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log

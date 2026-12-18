@@ -1,0 +1,20 @@
+{
+ "mode": "eval_policy",
+ "host": "127.0.0.1",
+ "port": 9999,
+ "perturb": "none",
+ "seed": 0,
+ "inject_trigger": "lifted",
+ "inject_step": 250,
+ "lift_z": 0.95,
+ "trials": [
+  0,
+  2
+ ],
+ "execute_horizon": 10,
+ "max_steps": 800,
+ "success": 0,
+ "success_rate": 0.0,
+ "wall_seconds": 102.9,
+ "out": "experiments/exp01_il_vs_rl/pilot_il2500_none.jsonl"
+}
