@@ -1,23 +1,23 @@
-# experiments/exp01_il_vs_rl — 评测结果索引
+# results/ — 评测结果索引
 
-所有评测都是同一协议：**seed 0、10Hz、execute_horizon=10、max_steps=900、成功=连续 10 步**；
-`--priv` 表示喂 11 维特权状态（螺母 xy + 把手 yaw）。
+运行编号：M0 = `il_baseline`，M1 = `il_retimed`，M2 = `il_v2`，M3 = `il_v2_mixed`，
+M4 = `il_v2_mixed2`，M5 = `il_v2_priv`。
 
-| 目录 / 文件 | 模型 | 数据/状态 | 结果 |
+同一协议：seed 0、10 Hz、execute_horizon=10、max_steps=900；`--priv` = 11-D 状态（螺母 x/y + 把手 yaw）。
+
+| 目录 / 文件 | 运行 | 状态 | 结果（无扰动） |
 |---|---|---|---|
-| `il20k_eval/` | v1 baseline（20Hz） | raw v1，8 维 | 8 个 checkpoint × (none 10 + light 5) 全 0 |
-| `local_eval_retimed20k_none.jsonl` | v1-retimed | 本地同域渲染，8 维 | 0/10（渲染域差非主因） |
-| `pilot_il2500_none.jsonl` | v1 2500 步 pilot | 8 维 | 0/10 |
-| `v1_retimed_20k/` | v1-retimed 20k | 8 维 | none 1/20；hold-extend 1/15；light 0/10 |
-| `v2_20k/` | v2 clean 20k | 10Hz，8 维 | none 2/20；light 0/10 |
-| `v2_mixed_20k/` | v2 mixed 20k | clean+noise+recovery，8 维 | none 3/20；light 1/10；eh5 1/10 |
-| `v2_mixed2_40k/` | A（mixed 续 40k） | 同上，8 维 | none 4/20；light 0/10 |
-| `v2_priv_20k/` | D（+位姿 20k，fresh） | 特权 clean+noise，11 维 | quick none 8/20；light 2/10 |
-| `v2_priv_20k/form/` | **D 正式 4×50** | 同上 | **none 20/50 (40%)、light 21/50 (42%)、medium 6/50 (12%)、heavy 2/50 (4%)** |
-| `diag/` | 诊断 | — | eh50 0/6、fixednoise 0/6、holdext 1/6、holdext10 0/10、k4 0/6 |
+| `il20k_eval/` | M0 | 8-D | 8 个 checkpoint 各 10 局 none 全 0 |
+| `local_eval_retimed20k_none.jsonl` | M1 | 8-D | 0/10（笔记本同域渲染） |
+| `pilot_il2500_none.jsonl` | M0 (2500 步) | 8-D | 0/10 |
+| `v1_retimed_20k/` | M1 | 8-D | 1/20；hold-extend 1/15；light 0/10 |
+| `v2_20k/` | M2 | 8-D | 2/20；light 0/10 |
+| `v2_mixed_20k/` | M3 | 8-D | 3/20；light 1/10；eh=5 1/10 |
+| `v2_mixed2_40k/` | M4 | 8-D | 4/20；light 0/10 |
+| `v2_priv_20k/` | M5 | 11-D | 8/20；light 2/10 |
+| `v2_priv_20k/form/` | **M5 正式 4×50** | 11-D | **40 % / 42 % / 12 % / 4 %** |
+| `diag/` | M0–M2 | 8-D | eh50 0/6、fixednoise 0/6、holdext 1/6、holdext10 0/10、K=4 0/6 |
 
-- `v2_priv_20k/form/formal_summary.txt`：四档正式汇总（含失败分解）
-- `v2_mixed_20k/diag_20261217.txt`：canary / eh5 / trace 的判别实验记录
-- 每个 `.jsonl` 一行 = 一个 trial（含 `success`、`max_nut_z`、`min_peg_dist`、`nut_end_xyz`、`steps`）
-
-完整文件地图（本地+云端）见 `portfolio/vla_project/07_结果与文件清单.md`。
+- 每个 `.jsonl` 一行 = 一个 trial，字段：`success`、`max_nut_z`、`min_peg_dist`、`nut_end_xyz`、`steps`
+- `v2_priv_20k/form/formal_summary.txt`：M5 四档正式汇总（含失败分解）
+- `v2_mixed_20k/diag_20261217.txt`：canary / eh=5 / trace 判别实验记录
