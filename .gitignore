@@ -2,6 +2,7 @@
 data/
 *.npz
 *.mp4
+!assets/media/*.mp4
 *.pt
 *.safetensors
 *.tar.gz
